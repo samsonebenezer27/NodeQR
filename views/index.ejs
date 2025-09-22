@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>qr testing</title>
+</head>
+
+<body>
+    <center>
+        <h2>QR CHECKING</h2>
+
+
+        <form action="/data" method="post">
+            <input type="text" name="qrcode" placeholder="ENTER DATA">
+            <button type="submit">GENERATE QR</button>
+        </form>
+
+    </center>
+
+    <!-- script -->
+
+    <center>
+        <% if (qr) { %>
+
+            <h1>YOUR QR</h1>
+
+            <img src="<%= qr %>" alt="">
+
+            <% } else { %>
+                <span>PLEASE ENTER DATA TO GENERATE QRCODE</span>
+                <% } %>
+
+    </center>
+
+
+
+
+
+
+</body>
+
+</html>
